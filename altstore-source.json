@@ -32,6 +32,30 @@
       "beta": false,
       "versions": [
         {
+          "version": "26.12.2",
+          "buildVersion": "261200200",
+          "marketingVersion": "26.12.2 (261200200)",
+          "date": "2026-12-11",
+          "size": 30857645,
+          "downloadURL": "https://releases.vexl.it/ios/8b0429e5-fd28-484d-b748-569291d6d857/",
+          "localizedDescription": "What is new in 26.12.2\n\nOptional usage statistics\n\u2022 On first open, Vexl asks once if you want to share usage statistics to help us spot where the app falls short.\n\u2022 Usage statistics are off by default. Nothing is recorded or sent unless you say yes.\n\u2022 Reports leave out your full phone number, contacts, messages, offer text, and precise location, and use temporary codes instead of a permanent user ID or exact times.\n\u2022 Encrypted uploads go through an independent OHTTP relay so Vexl doesn't see your IP address.\n\u2022 You can turn usage statistics on or off anytime in App settings, and read how they work at vexl.it/post/improving-vexl-keeping-it-private.\n\nOffers\n\u2022 When you try to delete an offer, Vexl now suggests pausing it instead. Your offer stays hidden from the market and you can resume it when you're back.\n\nChats and identity reveal\n\u2022 The Give love donation prompt no longer interrupts your chat as a pop-up. It now appears inside the chat as a Vexlbot bubble until you tap or dismiss it.\n\u2022 Ticking Profile photo on the Reveal identity screen when you don't have a photo saved opens the photo picker and selects the row once you pick a photo.\n\nSecurity and fixes\n\u2022 Over-the-air updates must now be signed before the app runs them.\n\u2022 Fixed contacts re-import getting stuck when your network came back empty.",
+          "minOSVersion": "16.4",
+          "appPermissions": {
+            "entitlements": ["com.apple.developer.associated-domains"],
+            "privacy": {
+              "NSCalendarsFullAccessUsageDescription": "Vexl needs access to your calendar for scheduling trade meetings. Your data is kept private and only used for coordinating trades.",
+              "NSCalendarsUsageDescription": "Vexl needs access to your calendar for scheduling trade meetings. Your data is kept private and only used for coordinating trades.",
+              "NSCameraUsageDescription": "Vexl wants to access your camera in order to take a photo for your avatar or scan QR code to add other users to your Vexl network.",
+              "NSContactsUsageDescription": "Vexl needs access to your contacts to make your offers visible for them in a secure way. Phone number of contacts you select will be encrypted and uploaded to the server.",
+              "NSFaceIDUsageDescription": "Vexl needs access to FaceID to secure your account and make it easier to log in.",
+              "NSLocationWhenInUseUsageDescription": "Vexl needs access to you location to show your position on the map. Location will never be share with anyone (even ourselves).",
+              "NSPhotoLibraryUsageDescription": "Vexl wants to access your photos in order to select a picture for your avatar.",
+              "NSRemindersFullAccessUsageDescription": "Vexl needs access to your reminders for scheduling trade meetings. Your data is kept private and only used for coordinating trades.",
+              "NSRemindersUsageDescription": "Vexl needs access to your reminders for scheduling trade meetings. Your data is kept private and only used for coordinating trades."
+            }
+          }
+        },
+        {
           "version": "26.11.3",
           "buildVersion": "261100300",
           "marketingVersion": "26.11.3 (261100300)",
